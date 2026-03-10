@@ -1,14 +1,11 @@
-import Kepek from "./components/Kepek"
-import Login from "./components/Login"
 
-
-const App = () => {
-
+import Image from './Components/Image';
+function App() {
+ 
   return (
-    <div>
-      <Login/>
-      <Kepek/>
-    </div>
+    <>
+    <Image/>   
+    </>
   )
 }
 
